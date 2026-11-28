@@ -6,14 +6,32 @@ Zero-lag study, simulation, and visual engineering solver platform for **GATE ME
 
 ## Screenshots
 
-| View 1 | View 2 |
-| :---: | :---: |
-| ![](docs/screenshots/screen-01.png) | ![](docs/screenshots/screen-02.png) |
-| ![](docs/screenshots/screen-03.png) | ![](docs/screenshots/screen-04.png) |
-| ![](docs/screenshots/screen-05.png) | ![](docs/screenshots/screen-06.png) |
-| ![](docs/screenshots/screen-07.png) | ![](docs/screenshots/screen-08.png) |
-| ![](docs/screenshots/screen-09.png) | ![](docs/screenshots/screen-10.png) |
-| ![](docs/screenshots/screen-11.png) | |
+### Command Center & Exam Hub
+![](docs/screenshots/screen-01.png)
+
+### Syllabus Mastery & Micro-Lessons
+![](docs/screenshots/screen-02.png)
+
+### Interactive SVG Mohr's Circle & Visual Solvers
+![](docs/screenshots/screen-03.png)
+
+### Textbook Formula Vault
+![](docs/screenshots/screen-04.png)
+
+### Additional Views
+![](docs/screenshots/screen-05.png)
+
+![](docs/screenshots/screen-06.png)
+
+![](docs/screenshots/screen-07.png)
+
+![](docs/screenshots/screen-08.png)
+
+![](docs/screenshots/screen-09.png)
+
+![](docs/screenshots/screen-10.png)
+
+![](docs/screenshots/screen-11.png)
 
 ## Core Features
 - **TCS iON-Style CBT Mock Engine:** Full 65-question / 180-minute GATE simulation (10 GA + 55 Core ME), MCQ/MSQ/NAT support, sectional switching, resume support, post-test filters, and a draggable virtual scientific calculator with history tape.
